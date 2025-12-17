@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>주민등록증 모바일 타이머</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage">
+    <!-- QR 아래 ~ 안내문구 위 사이에 타이머가 보이도록 오버레이 -->
+    <div class="overlay" aria-label="남은시간 타이머">
+      <div class="timer-row">
+        <span class="label">남은시간</span>
+        <span id="remainText" class="remain">60초</span>
+      </div>
+
+      <div class="bar-track" aria-label="timer bar">
+        <div id="bar" class="bar-fill"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
